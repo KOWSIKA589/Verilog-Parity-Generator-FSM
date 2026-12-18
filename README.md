@@ -41,4 +41,4 @@ The simulation waveform can be viewed using GTKWave.
 - Writing testbenches and analyzing simulation waveforms.
 
 ## Author
-Verilog HDL Practice Projects
+S KOWSIKA | ECE STUDENT
