@@ -40,5 +40,9 @@ The simulation waveform can be viewed using GTKWave.
 - Understanding serial parity generation.
 - Writing testbenches and analyzing simulation waveforms.
 
+## Tools Used
+- Verilog HDL
+- Vivado
+
 ## Author
 S KOWSIKA | ECE STUDENT
